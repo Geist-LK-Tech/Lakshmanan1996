@@ -1,4 +1,12 @@
-<h1 align="center">Hi, I'm Lakshmanan 👋</h1>
+<!-- 3D-style shaded banner -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Lakshmanan&fontSize=64&fontColor=ffffff&fontAlignY=40&animation=twinkling&desc=DevOps%20%2F%20Infrastructure%20Engineer&descAlignY=62&descSize=20&stroke=00d4ff&strokeWidth=2" alt="banner" />
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=00D4FF&center=true&vCenter=true&width=600&lines=9%2B+years+in+DevOps+%26+Cloud;Terraform+%7C+Kubernetes+%7C+CI%2FCD;AWS+%7C+GCP+%7C+Observability" alt="typing" />
+</p>
+
 <p align="center"><b>DevOps / Infrastructure Engineer</b> · 9+ years · Bangalore, India</p>
 
 <p align="center">
@@ -34,6 +42,18 @@ I build and run cloud infrastructure: Terraform, Kubernetes, CI/CD and monitorin
   <img src="https://streak-stats.demolab.com/?user=Lakshmanan1996&hide_border=true" alt="streak" />
 </p>
 
+## 🧊 3D contribution graph
+
+<p align="center">
+  <img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution graph" width="100%" />
+</p>
+
+## 🐍 Contribution snake
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Lakshmanan1996/Lakshmanan1996/output/github-contribution-grid-snake-dark.svg" alt="snake" />
+</p>
+
 ## 🆕 Latest repositories
 
 <!-- REPOS:START -->
@@ -41,4 +61,4 @@ I build and run cloud infrastructure: Terraform, Kubernetes, CI/CD and monitorin
 
 ## 📫 Reach me
 
-[LinkedIn]https://www.linkedin.com/in/lakshmanan-ragunathan-55671a113/ · [Email](mailto:rlakshmana50@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/YOUR-LINKEDIN-ID) · [Email](mailto:rlakshmana50@gmail.com)
