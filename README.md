@@ -41,4 +41,4 @@ I build and run cloud infrastructure: Terraform, Kubernetes, CI/CD and monitorin
 
 ## 📫 Reach me
 
-[LinkedIn](https://www.linkedin.com/in/YOUR-LINKEDIN-ID) · [Email](mailto:rlakshmana50@gmail.com)
+[LinkedIn]https://www.linkedin.com/in/lakshmanan-ragunathan-55671a113/ · [Email](mailto:rlakshmana50@gmail.com)
