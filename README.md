@@ -57,6 +57,14 @@ I build and run cloud infrastructure: Terraform, Kubernetes, CI/CD and monitorin
 ## 🆕 Latest repositories
 
 <!-- REPOS:START -->
+| Project | About | Language | Updated |
+|---|---|---|---|
+| [**glue-assist-AI**](https://github.com/Lakshmanan1996/glue-assist-AI) | - | CSS | 2026-12-08 |
+| [**lakshmanan-portfolio**](https://github.com/Lakshmanan1996/lakshmanan-portfolio) | - | HTML | 2026-12-04 |
+| [**chatbot-glue-assist**](https://github.com/Lakshmanan1996/chatbot-glue-assist) | - | Python | 2026-10-30 |
+| [**msp-ai-automation**](https://github.com/Lakshmanan1996/msp-ai-automation) | - | Python | 2026-10-30 |
+| [**FDE**](https://github.com/Lakshmanan1996/FDE) | Learning FDE | Python | 2026-10-28 |
+| [**Lakshmanan_IT_Portfolio**](https://github.com/Lakshmanan1996/Lakshmanan_IT_Portfolio) | - | CSS | 2026-07-21 |
 <!-- REPOS:END -->
 
 ## 📫 Reach me
